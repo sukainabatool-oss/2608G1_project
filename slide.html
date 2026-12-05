@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-4.0.0.js"
+        integrity="sha256-9fsHeVnKBvqh3FB2HYu7g2xseAZ5MlN6Kz/qnkASV8U=" crossorigin="anonymous"></script>
+    <style>
+        #box {
+            background-color: rgb(143, 0, 69);
+            color: azure;
+            padding: 30px;
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="box">
+        Hello Students!!!
+    </div><br>
+    <br>
+    <button id="slidedown">Slide Down</button>
+      <button id="slideup">Slide Up</button>
+        <button id="slidetoggle">Slide Toggle</button>
+    <script>
+        $(document).ready(function(){
+
+            $("#slidedown").click(function(){
+                $("#box").slideDown(1000)
+            })
+
+             $("#slideup").click(function(){
+                $("#box").slideUp(1000)
+            })
+             $("#slidetoggle").click(function(){
+                $("#box").slideToggle(1000)
+            })
+
+        })
+    </script>
+</body>
+
+</html>

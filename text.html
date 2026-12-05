@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-4.0.0.js"
+        integrity="sha256-9fsHeVnKBvqh3FB2HYu7g2xseAZ5MlN6Kz/qnkASV8U=" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+    <h1 id="heading">Hello world</h1>
+    <p id="para">Yeah purana paragraph hai</p>
+
+    <button id="btnText">Change text</button>
+    <button id="btnHtml">Change html</button>
+    <button id="btnGet">Get text</button>
+
+
+    <script>
+        $(document).ready(function () {
+            // text change krna
+
+            $("#btnText").click(function () {
+                $("#heading").text("Welcome to Aptech learning")
+            })
+
+
+            $("#btnHtml").click(function () {
+                $("#para").html("<b style='color:blue;'>New Paragraph</b> <br>Hehehehehe")
+            })
+
+            $("#btnGet").click(function () {
+                let oldText = $("#heading").text();
+
+                alert("heading mein yeah likhe hai" + oldText);
+            })
+
+
+        })
+    </script>
+</body>
+
+</html>

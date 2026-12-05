@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-4.0.0.js"
+        integrity="sha256-9fsHeVnKBvqh3FB2HYu7g2xseAZ5MlN6Kz/qnkASV8U=" crossorigin="anonymous"></script>
+
+
+    <style>
+        body {
+            background-color: aliceblue;
+            color: black;
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        body.dark {
+            background-color: black;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Light/Dark Mode</h1>
+
+    <button id="toggleBtn">🌙Dark Mode</button>
+    <script>
+        $(document).ready(function () {
+            $("#toggleBtn").click(function () {
+                $("body").toggleClass("dark")
+
+
+                if ($("body").hasClass("dark")) {
+                    $(this).text("🌞Light Mode")
+                } else {
+                    $(this).text("🌙Dark Mode")
+                }
+
+                if ($("body").hasClass("dark")) {
+                    $(this).css({
+                        "color": "black",
+                        "background-color": "white"
+                    })
+                } else {
+                    $(this).css({
+                        "color": "white",
+                        "background-color": "black"
+                    })
+                }
+
+            })
+
+        })
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-4.0.0.js" integrity="sha256-9fsHeVnKBvqh3FB2HYu7g2xseAZ5MlN6Kz/qnkASV8U=" crossorigin="anonymous"></script>
+</head>
+<style>
+    button{
+        padding: 8px 15px;
+        background-color:aquamarine ;
+    }
+</style>
+<body>
+    <!-- Click and change Text -->
+     <h2 id="heading">Hello Students!</h2>
+     <button id="changeBtn">Change Text</button>
+
+<!-- hide and show elements -->
+ <p id="para">This is a paragraph</p>
+
+
+ <button id="hideBtn">Hide</button>
+ <button id="showBtn">Show</button>
+
+
+ <!--Change CSS  -->
+
+ <button id="chagestyle">Change Style</button>
+
+<!-- Get input Value -->
+<input type="text" id="username" placeholder="Enter your username">
+<button id="submitbtn">Submit</button>
+<h3 id="result"></h3>
+
+     <script>
+      
+$(document).ready(function(){
+
+  // click and change text
+  $("#changeBtn").click(function(){
+    $("#heading").text("Welcome to jQuery!!!!!!😂")
+  })
+
+
+$("#hideBtn").click(function(){
+    $("#para").hide()
+})
+
+$("#showBtn").click(function(){
+    $("#para").show()
+})
+
+$("#chagestyle").click(function(){
+    $("#para").css({
+        "color":"red",
+        "font-size":"45px",
+        "background-color":"yellow"
+    })
+})
+
+$("#submitbtn").click(function(){
+    let name=$("#username").val();
+    $("#result").text("Hello " + name);
+})
+
+
+})
+
+     </script>
+</body>
+</html>

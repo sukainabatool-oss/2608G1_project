@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-4.0.0.js"
+        integrity="sha256-9fsHeVnKBvqh3FB2HYu7g2xseAZ5MlN6Kz/qnkASV8U=" crossorigin="anonymous"></script>
+    <style>
+        #box {
+            background-color: rgb(143, 0, 69);
+            color: azure;
+            padding: 30px;
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="box">
+        Hello Students!!!
+    </div><br>
+    <br>
+    <button id="show">Fade In </button>
+    <button id="hide">Fade Out </button>
+    <button id="fadeToggle"> Fade Toggle</button>
+    <button id="fadeTo">Fade To</button>
+    <script>
+        $(document).ready(function () {
+            $("#show").click(function () {
+                $("#box").fadeIn(2000)
+            })
+            $("#hide").click(function () {
+                $("#box").fadeOut(2000)
+            })
+            $("#fadeToggle").click(function () {
+                $("#box").fadeToggle(1000)
+            })
+
+            $("#fadeTo").click(function () {
+                $("#box").fadeTo(2000,0.7)
+            })
+
+        })
+    </script>
+</body>
+
+</html>
